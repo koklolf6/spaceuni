@@ -264,7 +264,7 @@ var iv=setInterval(function(){var el=Date.now()-t0;set(Math.min(88,6+el/110));tr
 <div id="gx" class="grp"></div>
 <div id="bot"><div id="card"></div><div class="grp" id="cats"></div><div class="grp" id="items"></div>
 <div class="grp"><button id="pause">Pausa</button><button id="slow">−</button><button id="fast">+</button><span id="tsb" style="display:flex;gap:2px;align-items:center;border-left:1px solid var(--line);margin-left:3px;padding-left:5px"><button id="tsn" class="on" title="Velocidad normal de la simulación">Normal</button><button id="tsr" title="Tiempo lento y realista: menos caos, para disfrutar con calma">🐢 Realista</button></span><button id="trail" class="on">Estelas</button><button id="cfg" title="Más ajustes: escala, zoom, efectos…">⚙ Ajustes</button><button id="shipb" title="Pilotar una nave pequeña en 1ª o 3ª persona">🚀 Nave</button><span id="gfxb" style="display:flex;gap:2px;align-items:center;border-left:1px solid var(--line);margin-left:3px;padding-left:5px"><span style="font-size:12px;color:var(--dim)">Gráficos</span><button data-g="perf" title="Máximo FPS: sin lente, luces ni contornos">Rendimiento</button><button data-g="normal" title="Equilibrado">Normal</button><button data-g="super" title="Resplandor, nebulosas, estrellas de color y explosiones mejoradas">✨ Super</button><button data-g="ultra" title="Espacio realista. ¡Muy pesado! Pide confirmación">🌌 Ultra</button><button data-g="sultrap" title="Galaxia, nebulosas y agujero negro central en versión ligera: se ve un poco mejor que Ultra y corre en equipos modestos">💠 Súper Ultra Rendimiento</button><button data-g="sultra" title="Galaxia entera con agujero negro central y más galaxias. ¡Extremo! Pide confirmación">💎 Súper Ultra</button></span><button id="helpb" title="Ayuda y tutorial (H)">? Ayuda</button></div>
-<div class="grp" id="adv"><button id="age" title="Las estrellas envejecen y evolucionan solas">Vida estelar</button><button id="lab" title="Mostrar nombres">Nombres</button><button id="real" class="on" title="Escala real: cuerpos más pequeños y agujeros negros proporcionales a su masa">Escala real</button><label style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--dim);padding:0 6px">Zoom <input id="zs" type="range" min="2" max="25" value="8" title="Velocidad del zoom"></label><label style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--dim);padding:0 6px">Mín <input id="zm" type="range" min="0" max="30" value="3" title="Distancia mínima de la cámara"></label><button id="bhgo" title="Viaja a un agujero negro a escala real del fondo">BH lejanos</button><button id="galgo" title="Panel de galaxias: viajar, editarlas y poblarlas (solo en Súper Ultra)">Galaxias</button><button id="natb" class="on" title="Las galaxias lejanas vecinas chocan y se fusionan solas, sin que tú lo provoques (solo en Súper Ultra)">☄ Choques solos</button><button id="bgg" class="on" title="Los sistemas, galaxias y agujeros negros del fondo sienten la gravedad: un agujero negro enorme puede jalar sistemas enteros">Gravedad lejana</button><button id="gridb" class="on" title="Mostrar u ocultar la zona cuadriculada">▦ Cuadrícula</button><label style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--dim);padding:0 6px">Brillo ▦ <input id="gbs" type="range" min="0.5" max="4" step="0.1" value="2.2" title="Brillo de la cuadrícula (la principal y la de cada galaxia)"></label><button id="rvb" title="Visión realista: sin contornos de dibujo, luz solo de las estrellas, espacio oscuro y lente gravitacional físico">👁 Visión real</button><button id="lcl" title="Lente caótico: el lente original, que deforma toda la pantalla incluso de lejos. Para experimentar (no disponible en Rendimiento)">🌀 Lente caótico</button><button id="fxall" class="on" title="Activar o desactivar todos los efectos visuales">Efectos</button><button id="fxl" class="on" title="Lente gravitacional de los agujeros negros">Lente</button><button id="fxt" class="on" title="Sombreado caricaturesco y contornos, más destellos en cruz y estrellas titilantes del Ultra">Cartoon</button><button id="fxg" class="on" title="Cada estrella con su propia luz">Luces</button></div>
+<div class="grp" id="adv"><button id="age" title="Las estrellas envejecen y evolucionan solas">Vida estelar</button><button id="lab" title="Mostrar nombres">Nombres</button><button id="real" class="on" title="Escala real: cuerpos más pequeños y agujeros negros proporcionales a su masa">Escala real</button><label style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--dim);padding:0 6px">Zoom <input id="zs" type="range" min="2" max="25" value="8" title="Velocidad del zoom"></label><label style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--dim);padding:0 6px">Mín <input id="zm" type="range" min="0" max="30" value="3" title="Distancia mínima de la cámara"></label><button id="bhgo" title="Viaja a un agujero negro a escala real del fondo">BH lejanos</button><button id="galgo" title="Panel de galaxias: viajar, editarlas y poblarlas (solo en Súper Ultra)">Galaxias</button><button id="natb" class="on" title="Las galaxias lejanas vecinas chocan y se fusionan solas, sin que tú lo provoques (solo en Súper Ultra)">☄ Choques solos</button><button id="bgg" class="on" title="Los sistemas, galaxias y agujeros negros del fondo sienten la gravedad: un agujero negro enorme puede jalar sistemas enteros">Gravedad lejana</button><button id="gridb" class="on" title="Mostrar u ocultar la zona cuadriculada">▦ Cuadrícula</button><label style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--dim);padding:0 6px">Brillo ▦ <input id="gbs" type="range" min="0.5" max="4" step="0.1" value="2.2" title="Brillo de la cuadrícula (la principal y la de cada galaxia)"></label><button id="bhr" title="Agujeros negros realistas: la velocidad de escape llega a la de la luz en el horizonte, así que no hay forma de salir. También los lejanos jalan y absorben, y se siente el pavor al acercarte">🕳 BH realistas</button><button id="rvb" title="Visión realista: sin contornos de dibujo, luz solo de las estrellas, espacio oscuro y lente gravitacional físico">👁 Visión real</button><button id="lcl" title="Lente caótico: el lente original, que deforma toda la pantalla incluso de lejos. Para experimentar (no disponible en Rendimiento)">🌀 Lente caótico</button><button id="fxall" class="on" title="Activar o desactivar todos los efectos visuales">Efectos</button><button id="fxl" class="on" title="Lente gravitacional de los agujeros negros">Lente</button><button id="fxt" class="on" title="Sombreado caricaturesco y contornos, más destellos en cruz y estrellas titilantes del Ultra">Cartoon</button><button id="fxg" class="on" title="Cada estrella con su propia luz">Luces</button></div>
 <div class="grp" id="presets"><button id="clr">Limpiar</button></div></div>
 <!--THREE-BEGIN-->
 <!-- Offline: deja three.min.js (r128) junto a este archivo, o incrústalo con incrustar_three.py. Si no está, usa el CDN como respaldo. -->
@@ -1441,7 +1441,7 @@ SUI.innerHTML='<div id="scock" style="position:absolute;inset:0;pointer-events:n
 '<div id="srw" title="Toca el radar para cambiar el alcance" style="position:absolute;left:10px;bottom:74px;width:110px;height:110px;pointer-events:auto"><canvas id="srad" width="150" height="150" style="width:100%;height:100%"></canvas></div>'+
 '<div id="sinfo" style="position:absolute;left:12px;top:calc(12px + env(safe-area-inset-top,0px));pointer-events:none;line-height:1.55;text-shadow:0 1px 3px #000"></div>'+
 '<div id="sheat" style="position:absolute;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translateX(-50%);width:180px;display:none;pointer-events:none;text-align:center;text-shadow:0 1px 3px #000">⚠ Temperatura<div style="height:7px;border:1px solid #fff6;border-radius:4px;margin-top:3px;overflow:hidden"><div id="sheatb" style="height:100%;width:0;background:linear-gradient(90deg,#ffd23d,#ff3d2e)"></div></div></div>'+
-'<div class="grp" style="position:absolute;right:10px;top:calc(10px + env(safe-area-inset-top,0px))"><button id="sv">👁 Vista</button><button id="sa" class="on">Asistencia</button><button id="sl" class="on">Visión limitada</button><button id="sx">✕ Salir</button></div>'+
+'<div class="grp" style="position:absolute;right:10px;top:calc(10px + env(safe-area-inset-top,0px))"><button id="sv">👁 Vista</button><button id="sa" class="on">Asistencia</button><button id="sl" class="on">Visión limitada</button><button id="sbh" title="Agujeros negros realistas">🕳 BH realistas</button><button id="sx">✕ Salir</button></div>'+
 '<div class="grp" style="position:absolute;left:10px;bottom:calc(14px + env(safe-area-inset-bottom,0px))"><button id="srl">↶</button><button id="srr">↷</button></div>'+
 '<div class="grp" style="position:absolute;right:10px;bottom:calc(14px + env(safe-area-inset-bottom,0px))"><button id="swp">⇄ Láser</button><button id="sfi">🔫 Fuego</button><button id="sbk">■ Frenar</button><button id="sbo">⚡ Impulso</button><button id="sfw">▲ Avanzar</button></div>'+
 '<div id="shint" style="position:absolute;left:50%;bottom:calc(74px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);color:var(--dim);text-align:center;pointer-events:none;text-shadow:0 1px 3px #000;font-size:11px;max-width:90%">Arrastra para girar · W/S avanzar · A/D lado · Espacio/C subir-bajar · Q/E rolar · Shift impulso · X frenar · J disparar · T arma · V vista · Esc salir</div>';
@@ -1464,37 +1464,136 @@ addEventListener('keydown',e=>{if(!shipOn)return;const k=e.key.toLowerCase();e.s
   if(k==='escape'){exitShip();return}if(k==='v'){if(!e.repeat)shipView();return}
   if(k==='t'){if(!e.repeat)shipWeapon();return}if(k==='f'){sg('sa').click();return}if(k==='l'){sg('sl').click();return}SH.keys.add(k)},true);
 const SHIDE=['top','info','hint','bot','card','ed'];
+// ===== Agujeros negros: gravedad (también los lejanos), pavor y captura. Todo visual y sonoro, sin texto =====
+let BHR=false;const C_LIGHT=700,FOV0=50,SKN=new Set(),DRD={ph:0,pp:0,au:null,f:''},DR={on:false},_gw=new V(),_gs=new V();
+(function(){const r=document.createElement('div');r.id='sdread';r.style.cssText='position:absolute;inset:0;pointer-events:none;display:none;z-index:9;overflow:hidden;--c:0;--g:40%;--ga:0';
+  const B='position:absolute;inset:0;opacity:0;';
+  r.innerHTML='<div class="db" style="'+B+'background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 35%,rgba(110,160,255,.42) 100%)"></div>'+
+  '<div class="dv" style="'+B+'background:radial-gradient(circle farthest-corner at 50% 50%,rgba(0,0,0,0) calc(78% - var(--c)*74%),rgba(3,0,6,.97) calc(108% - var(--c)*84%))"></div>'+
+  '<canvas class="dt" width="480" height="270" style="'+B+'width:100%;height:100%"></canvas>'+
+  '<div class="dg" style="position:absolute;inset:0;background:radial-gradient(circle farthest-corner at 50% 50%,rgba(0,0,0,0) calc(var(--g) - 1%),rgba(215,232,255,var(--ga)) var(--g),rgba(90,140,255,calc(var(--ga)*.45)) calc(var(--g) + 4%),rgba(0,0,0,0) calc(var(--g) + 13%))"></div>'+
+  '<div class="dr" style="'+B+'background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 28%,rgba(120,0,12,.62) 70%,rgba(30,0,0,.96) 100%)"></div>'+
+  '<canvas class="dn" width="160" height="90" style="'+B+'width:100%;height:100%;image-rendering:pixelated"></canvas>'+
+  '<div class="dk" style="'+B+'background:#000"></div>';
+  SUI.appendChild(r);DR.root=r;for(const k of['db','dv','dt','dr','dn','dk'])DR[k]=r.querySelector('.'+k);DR.nx=DR.dn.getContext('2d');DR.tx=DR.dt.getContext('2d')})();
+function setBHR(v){BHR=v;$('bhr').classList.toggle('on',v);sg('sbh').classList.toggle('on',v);if(shipOn)dreadReset();toast(v?'Agujeros negros realistas: para escapar de uno tendrías que superar la velocidad de la luz':'Agujeros negros realistas desactivados')}
+$('bhr').onclick=()=>setBHR(!BHR);sg('sbh').onclick=()=>setBHR(!BHR);
+function segHit(a,b,c,r){const ax=b.x-a.x,ay=b.y-a.y,az=b.z-a.z,l2=ax*ax+ay*ay+az*az;let t=l2>1e-12?((c.x-a.x)*ax+(c.y-a.y)*ay+(c.z-a.z)*az)/l2:0;t=t<0?0:t>1?1:t;const x=a.x+ax*t-c.x,y=a.y+ay*t-c.y,z=a.z+az*t-c.z;return x*x+y*y+z*z<r*r}
+// Lista de todos los agujeros negros que afectan a la nave: cuerpos reales + lejanos del fondo (sin activarlos) + núcleos de galaxia
+function shipHoles(S){const H=[],P=S.pos,near=S.nearG||(S.nearG=new Set());near.clear();if(!BHR)return H;
+  // Realista: la velocidad de escape es C_LIGHT justo en el horizonte (gm = c²·rs/2), así que dentro de él nada escapa
+  const mk=(p,rs,g,gl)=>{const gm=C_LIGHT*C_LIGHT*rs/2;return{p,rs,gm:g?gm:0,zr:Math.max(rs*16,Math.min(rs*120,Math.sqrt(gm/2.5))),g:gl}};
+  for(const b of bodies){if(b.dead||!b.T.bh||b.T.worm||b.chunk)continue;H.push(mk(b.pos,b.r,true))}
+  for(const o of bgSys){if(o.gone||!o.rs)continue;const q=mk(o.c,o.rs,true,o.g);H.push(q);if(o.g&&P.distanceTo(o.c)<q.zr*1.6)near.add(o.g)}
+  if(GAL.on)for(const g of galBH){if(!g.visible)continue;g.getWorldPosition(_gw);g.getWorldScale(_gs);H.push(mk(_gw.clone(),700*_gs.x,true))}
+  return H}
+function heart(n,v){const c=SND.ctx;if(!SND.on||!c||c.state!=='running')return;const t=c.currentTime+.005;try{if(n===1){sfxTn(t,.24,'sine',68,32,.95*v,.008);sfxNz(t,.12,'lowpass',180,60,.8,.25*v,.008)}else sfxTn(t,.2,'sine',56,28,.7*v,.008)}catch(e){}}
+function dreadSting(){const c=SND.ctx;if(!SND.on||!c||c.state!=='running')return;const t=c.currentTime+.005;try{sfxTn(t,1.8,'sawtooth',520,45,.32,.01);sfxTn(t,2.4,'sine',38,24,.9,.05);sfxNz(t,2.2,'lowpass',3200,50,1.2,.7,.02);sfxTn(t+.02,1.2,'square',233,196,.07,.02)}catch(e){}}
+// Zumbido grave continuo + chillido agudo que sube + ruido, según lo cerca que estés
+function dreadAud(dk,cap,tf){const c=SND.ctx;if(!c||!SND.on||c.state!=='running'){if(DRD.au)DRD.au.g.gain.value=0;return}
+  let A=DRD.au;if(!A){const mk=(t,f)=>{const o=c.createOscillator();o.type=t;o.frequency.value=f;return o},g=c.createGain();g.gain.value=0;g.connect(SND.sg);
+    const o1=mk('sine',41),o2=mk('sine',43.7),o3=mk('sawtooth',55),o4=mk('sine',700),lf=mk('sine',5.5),lp=c.createBiquadFilter();lp.type='lowpass';lp.frequency.value=140;lp.Q.value=4;
+    const g1=c.createGain(),g3=c.createGain(),g4=c.createGain(),lg=c.createGain(),gn=c.createGain(),bp=c.createBiquadFilter(),ns=c.createBufferSource();
+    g1.gain.value=.55;g3.gain.value=.22;g4.gain.value=0;lg.gain.value=34;gn.gain.value=0;bp.type='bandpass';bp.frequency.value=220;bp.Q.value=1.2;ns.buffer=SND.nb;ns.loop=true;
+    o1.connect(g1);o2.connect(g1);g1.connect(g);o3.connect(lp);lp.connect(g3);g3.connect(g);lf.connect(lg);lg.connect(o4.frequency);o4.connect(g4);g4.connect(g);ns.connect(bp);bp.connect(gn);gn.connect(g);
+    [o1,o2,o3,o4,lf,ns].forEach(o=>o.start());A=DRD.au={g,g4,gn,lp,o3,o4}}
+  const t=c.currentTime,k2=dk*dk,cut=cap&&cap.cut;
+  A.g.gain.setTargetAtTime(cut?0:dk*.9,t,cut?.02:.15);A.lp.frequency.setTargetAtTime(90+k2*500,t,.2);A.o3.frequency.setTargetAtTime((55-dk*14)*(.4+.6*tf),t,.3);
+  A.o4.frequency.setTargetAtTime((520+k2*1300)*(.5+.5*tf),t,.3);A.g4.gain.setTargetAtTime(k2*.07,t,.2);A.gn.gain.setTargetAtTime(k2*.5,t,.2)}
+// Sucesos al azar: crujidos del casco, susurros, un tono lejano
+function dreadEvt(dt,dk){const c=SND.ctx;if(dk<.3||!SND.on||!c||c.state!=='running'||Math.random()>dt*dk*dk*.9)return;const t=c.currentTime+.01,r=Math.random();
+  try{if(r<.4){sfxNz(t,1.4,'bandpass',340,90,9,.3*dk,.2);sfxTn(t,1.3,'sawtooth',150+Math.random()*60,48,.1*dk,.15)}
+    else if(r<.8){for(let i=0;i<3;i++)sfxNz(t+i*.18,.32,'bandpass',1500+Math.random()*1800,900,7,.1*dk,.05)}
+    else sfxTn(t,2.2,'sine',1700+Math.random()*900,1650,.05*dk,.4)}catch(e){}}
+// Zarcillos oscuros que se arrastran desde los bordes de la pantalla
+function dreadTend(){const w=480,h=270,B=[],R=Math.random;for(let i=0;i<46;i++){const e=R()*4|0;let x,y;if(e===0){x=R()*w;y=-4}else if(e===1){x=R()*w;y=h+4}else if(e===2){x=-4;y=R()*h}else{x=w+4;y=R()*h}
+  let a=Math.atan2(h/2-y,w/2-x)+(R()-.5)*1.1;const pts=[[x,y]],n=12+(R()*14|0),st=8+R()*9;for(let k=0;k<n;k++){a+=(R()-.5)*.7;x+=Math.cos(a)*st;y+=Math.sin(a)*st;pts.push([x,y])}B.push({pts,ph:R()*6.28,len:.35+R()*.65})}return B}
+function dreadTendDraw(dk,tm){const x=DR.tx;x.clearRect(0,0,480,270);const B=DR.br||(DR.br=dreadTend());x.lineCap=x.lineJoin='round';
+  for(const b of B){const n=Math.min(b.pts.length-1,Math.floor(b.pts.length*Math.min(1,dk*1.3)*b.len*1.4));if(n<1)continue;
+    for(let pass=0;pass<2;pass++){x.strokeStyle=pass?'#000':'#3a0006';for(let k=0;k<n;k++){const p=b.pts[k],q=b.pts[k+1],wb=Math.sin(tm*2.2+b.ph+k*.6)*1.8;x.lineWidth=(pass?1:3.2)+(1-k/n)*5;x.beginPath();x.moveTo(p[0]+wb,p[1]);x.lineTo(q[0]+wb*.7,q[1]);x.stroke()}}}}
+function dreadNoise(dk){const x=DR.nx,w=160,h=90;if(!DR.id)DR.id=x.createImageData(w,h);const d=DR.id.data,n=w*h,am=160*dk;
+  for(let i=0;i<n;i++){const v=Math.random()*255|0,j=i*4;d[j]=d[j+1]=d[j+2]=v;d[j+3]=Math.random()<.45?0:Math.random()*am|0}
+  if(Math.random()<.12*dk){const y=Math.random()*h|0,hh=1+(Math.random()*5|0);for(let yy=y;yy<Math.min(h,y+hh);yy++)for(let xx=0;xx<w;xx++){const j=(yy*w+xx)*4;d[j]=200;d[j+1]=20;d[j+2]=30;d[j+3]=70+Math.random()*80|0}}
+  x.putImageData(DR.id,0,0)}
+function shipCapture(q){const S=SH;if(S.cap||S.inv>0)return;const rel=S.pos.clone().sub(q.p);let ax=rel.cross(new V(0,1,0));if(ax.lengthSq()<1e-8)ax=new V(1,0,0);ax.normalize();
+  S.cap={t:0,c:q.p,rs:q.rs,ax,spin:0,cut:0};S.vel.set(0,0,0);S.flash=1;shake=Math.max(shake,.4);dreadSting()}
+// Caída en espiral hacia el centro (la nave ya no obedece)
+function shipCapStep(h){const S=SH,c=S.cap;c.t+=h;S.inv=1;const rel=S.pos.clone().sub(c.c),r=rel.length();rel.applyAxisAngle(c.ax,(1.1+c.t*2.2)*h);rel.setLength(Math.max(c.rs*.03,r*Math.exp(-h*(.8+c.t*.9))));S.pos.copy(c.c).add(rel);S.vel.set(0,0,0)}
+function dreadReset(){const S=SH;S.cap=null;S.dk=0;S.blk=0;S.flash=0;S.fl=0;S.tf=1;DRD.ph=DRD.pp=0;DR.on=false;DR.root.style.display='none';renderer.domElement.style.filter='';DRD.f='';camera.fov=FOV0;
+  if(S.asp0){camera.aspect=S.asp0;S.aspSet=0}if(S.mesh&&S.ms){S.mesh.scale.setScalar(.5);S.ms=0}
+  const A=DRD.au;if(A&&SND.ctx)A.g.gain.setTargetAtTime(0,SND.ctx.currentTime,.03);try{sg('srw').style.filter=''}catch(e){}}
+function dreadFrame(S,dt,HL){
+  const P=S.pos,c=S.cap;let kT=0,Tt=0,tf=1;S.dk=S.dk||0;S.blk=S.blk||0;S.flash=S.flash||0;S.fl=S.fl||0;
+  for(const q of HL){const dx=P.x-q.p.x,dy=P.y-q.p.y,dz=P.z-q.p.z;if(Math.abs(dx)>q.zr||Math.abs(dy)>q.zr||Math.abs(dz)>q.zr)continue;const d=Math.sqrt(dx*dx+dy*dy+dz*dz);
+    if(d<q.zr){const k=Math.min(1,(q.zr-d)/Math.max(1e-6,q.zr-q.rs));if(k>kT)kT=k;const dd=Math.max(d,q.rs),t3=Math.pow(q.rs/dd,3)*3/(1+q.rs*.4),f=Math.sqrt(Math.max(.04,1-q.rs/dd));if(t3>Tt)Tt=t3;if(f<tf)tf=f}}
+  if(c){kT=1;tf=Math.max(.04,Math.min(tf,1/(1+c.t*1.8)));Tt=Math.max(Tt,1.2+c.t)}
+  S.tf=tf;S.dk+=(kT-S.dk)*(1-Math.exp(-dt*(kT>S.dk?2.4:1.1)));if(kT===0&&S.dk<.003)S.dk=0;
+  const dk=S.dk;
+  // latido: se acelera al acercarte y se arrastra en cámara lenta cerca del horizonte (dilatación del tiempo)
+  DRD.pp=DRD.ph;DRD.ph+=dt*(.7+dk*2.3+(c?c.t*.3:0))*(.25+.75*tf);
+  const fr=DRD.ph%1,fp=DRD.pp%1,cyc=Math.floor(DRD.ph)>Math.floor(DRD.pp);
+  if(dk>.1&&!(c&&c.cut)){const v=.25+.75*dk;if(cyc)heart(1,v);if(fr>=.22&&(fp<.22||cyc))heart(2,v)}
+  const pu=Math.min(1,Math.exp(-fr*9)+(fr>.22?.7*Math.exp(-(fr-.22)*10):0));
+  let gv=0,ga=0,ce=dk*(1+.08*pu);
+  if(c){
+    c.spin+=dt*(.5+c.t*1.3);S.blk=Math.min(1,Math.max(0,(c.t-2.6)/1));
+    const qd=new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(S.pos,c.c,new V(0,1,0)));S.q.slerp(qd,1-Math.exp(-dt*1.6));
+    ce=.55+.45*Math.min(1,Math.max(0,(c.t-1.2)/1.5));gv=46*(1-Math.min(1,Math.max(0,(c.t-.3)/3)));ga=Math.min(1,c.t/.7)*(1-Math.min(1,Math.max(0,(c.t-3.1)/.5)));
+    if(c.t>3.5&&!c.cut)c.cut=1; // silencio total antes del final
+    const m=S.mesh;if(m){const st=Math.min(5,c.t*1.6),w=.5/Math.sqrt(1+st*.6);m.scale.set(w,w,.5*(1+st));S.ms=1} // espaguetización: la nave se estira hacia el agujero
+    if(c.t>5.2){shipRespawn();S.inv=2.5;S.cap=null;S.dk=0;S.blk=1;S.snap=true;DRD.ph=DRD.pp=0;
+      const cx=SND.ctx;if(cx&&SND.on&&cx.state==='running')try{sfxTn(cx.currentTime+.4,1.6,'sine',46,28,.5,.25)}catch(e){}}
+  }else{if(S.blk>0)S.blk=Math.max(0,S.blk-dt*.5);if(S.ms&&S.mesh){S.mesh.scale.setScalar(.5);S.ms=0}}
+  S.flash=Math.max(0,S.flash-dt*1.6);
+  // apagones breves cuando ya estás muy cerca
+  S.fl=Math.max(0,S.fl-dt*5);if(dk>.45&&!c&&Math.random()<dt*dk*dk*1.4)S.fl=.55+Math.random()*.4;
+  // cámara: campo de visión que se ensancha, imagen estirada (mareas), temblor y giro
+  const j=dk*dk;camera.fov=FOV0+j*26+(c?Math.min(40,c.t*14):0);
+  if(camera.aspect!==S.aspSet)S.asp0=camera.aspect;camera.aspect=S.asp0*(dk>.01?1/(1+.3*Math.min(3.5,Tt)*Math.min(1,dk*2)):1);S.aspSet=camera.aspect;
+  if(j>.002||c){const r=()=>Math.random()-.5;camera.rotateZ(r()*.045*j+Math.sin(performance.now()*.011)*.02*j+(c?c.spin:0));camera.rotateX(r()*.025*j);camera.rotateY(r()*.025*j);
+    camera.position.x+=r()*j*.003;camera.position.y+=r()*j*.003;camera.position.z+=r()*j*.003}
+  // capas de pantalla
+  const on=dk>.004||S.blk>.002||S.flash>.01||S.fl>.01;if(on!==DR.on){DR.on=on;DR.root.style.display=on?'block':'none'}
+  if(on){DRD.fr=(DRD.fr||0)+1;const R=DR.root.style;R.setProperty('--c',Math.min(1,ce).toFixed(3));R.setProperty('--g',gv.toFixed(1)+'%');R.setProperty('--ga',ga.toFixed(2));
+    DR.dv.style.opacity=Math.min(1,dk*1.7).toFixed(3);DR.dr.style.opacity=Math.min(1,(.25+pu*.75)*dk*dk*1.1+S.flash).toFixed(3);DR.dn.style.opacity=(dk*dk*.34).toFixed(3);
+    DR.db.style.opacity=(c?Math.min(1,.7+c.t*.2):Math.max(0,Math.min(1,(dk-.35)/.65))*.9).toFixed(3);DR.dt.style.opacity=Math.min(1,dk*1.4).toFixed(3);DR.dk.style.opacity=Math.max(S.blk,S.fl).toFixed(3);
+    if(dk>.12&&(DRD.fr&1))dreadNoise(dk);if(dk>.2&&(DRD.fr&3)===0)dreadTendDraw(dk,performance.now()/1000)}
+  if(dk>.2){const f='saturate('+(1-.55*dk).toFixed(2)+') contrast('+(1+.3*dk).toFixed(2)+') brightness('+(1-.28*dk).toFixed(2)+')';if(DRD.f!==f){DRD.f=f;renderer.domElement.style.filter=f}}
+  else if(DRD.f){DRD.f='';renderer.domElement.style.filter=''}
+  const rw=sg('srw').style;if(dk>.2)rw.filter='drop-shadow(0 0 '+(3+9*pu).toFixed(1)+'px rgba(255,20,20,'+(.4+.6*dk).toFixed(2)+'))';else if(rw.filter)rw.filter='';
+  dreadAud(dk,S.cap||c,tf);dreadEvt(dt,dk)}
 function shipRespawn(){SH.pos.copy(SH.spawn);SH.vel.set(0,0,0);SH.heat=0;SH.inv=.8}
 function shipDestroy(msg){if(SH.inv>0)return;boom(SH.pos.clone(),new V(0,1,0),{color:'#ffb060',radius:.6,sparks:100,shake:.5},.5);toast('Nave destruida: '+msg);shipRespawn();SH.snap=true}
 function enterShip(){if(shipOn)return;if(!SH.mesh)SH.mesh=buildShip();
   const dv=camera.position.clone().sub(cam.t),dist=Math.min(Math.max(dv.length(),6),14);SH.spawn.copy(cam.t).addScaledVector(dv.length()>1e-6?dv.normalize():new V(0,0,1),dist);
   SH.q.setFromRotationMatrix(new THREE.Matrix4().lookAt(SH.spawn,cam.t,new V(0,1,0)));SH.pos.copy(SH.spawn);SH.vel.set(0,0,0);SH.heat=0;SH.inv=.8;SH.zoom=1;SH.keys.clear();SH.snap=true;
   if(sel){sel=null;showEd()}SHIDE.forEach(i=>{const el=document.getElementById(i);if(el){el.dataset.d=el.style.display;el.style.display='none'}});
-  SH.gridV=grid.visible;grid.visible=false;SUI.style.display='block';shipOn=true;toast('Nave lista · 1ª/3ª persona con V')}
-function exitShip(){if(!shipOn)return;shipOn=false;SUI.style.display='none';SH.mesh.visible=false;SH.keys.clear();shipClear();SH.fire=0;SH.fwdIn=SH.rollIn=SH.boostIn=SH.brakeIn=0;
+  SH.gridV=grid.visible;grid.visible=false;SUI.style.display='block';dreadReset();shipOn=true;toast('Nave lista · 1ª/3ª persona con V')}
+function exitShip(){if(!shipOn)return;shipOn=false;dreadReset();SUI.style.display='none';SH.mesh.visible=false;SH.keys.clear();shipClear();SH.fire=0;SH.fwdIn=SH.rollIn=SH.boostIn=SH.brakeIn=0;
   SHIDE.forEach(i=>{const el=document.getElementById(i);if(el)el.style.display=el.dataset.d||''});grid.visible=SH.gridV;
   bodies.forEach(b=>{b.mesh.visible=true;if(b.trail)b.trail.visible=trailsOn});bgP.visible=bgL.visible=true;bgBH.forEach(g=>g.visible=true);
   camera.up.set(0,1,0);cam.t.copy(SH.pos);cam.d=Math.max(zmin,22)}
 $('shipb').onclick=()=>enterShip();
-function shipFrame(dt){const S=SH,k=S.keys;
+function shipFrame(dt){const S=SH,k=S.cap?SKN:S.keys;if(S.cap){S.lx=S.ly=0;S.fwdIn=S.boostIn=S.brakeIn=S.rollIn=0}const HL=shipHoles(S);
   if(S.inv>0)S.inv-=dt;
   const roll=(k.has('q')?1:0)-(k.has('e')?1:0)+S.rollIn;
   S.q.multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(-S.ly*.0035,-S.lx*.0035,roll*dt*1.7,'YXZ'))).normalize();S.lx=S.ly=0;
   const f=(k.has('w')?1:0)-(k.has('s')?1:0)+S.fwdIn,r=(k.has('d')?1:0)-(k.has('a')?1:0),u=(k.has(' ')?1:0)-(k.has('c')?1:0),any=f||r||u,boost=(k.has('shift')||S.boostIn)?7:1,brake=k.has('x')||S.brakeIn;
-  const th=new V(r,u,-f);if(th.lengthSq()>1)th.normalize();th.applyQuaternion(S.q).multiplyScalar(9*boost);
+  const th=new V(r,u,-f);if(th.lengthSq()>1)th.normalize();th.applyQuaternion(S.q).multiplyScalar(9*boost);if(BHR){let df=1;for(const q of HL){const d=S.pos.distanceTo(q.p);if(d<q.zr)df=Math.min(df,Math.sqrt(Math.max(0,1-q.rs/d)))}th.multiplyScalar(df)}
   // cuerpo más cercano (para asistencia y datos)
   let nb=null,nd=1e9;for(const b of bodies){if(b.chunk||b.T.neb||b.T.warp)continue;const d=S.pos.distanceTo(b.pos)-b.r;if(d<nd){nd=d;nb=b}}
   const ref=nb&&nd<25?nb.vel:new V();
   const NS=3,h=dt/NS;let hot=0;
-  for(let n=0;n<NS;n++){const a=th.clone();
-    for(const b of bodies){if(b.T.neb||b.T.warp||b.T.rep||b.m<.001)continue;const dx=b.pos.x-S.pos.x,dy=b.pos.y-S.pos.y,dz=b.pos.z-S.pos.z,d2=dx*dx+dy*dy+dz*dz+.01,ff=G*b.m/(d2*Math.sqrt(d2));a.x+=dx*ff;a.y+=dy*ff;a.z+=dz*ff}
-    const al=a.length();if(!isFinite(al))a.set(0,0,0);else if(al>400)a.multiplyScalar(400/al);
+  for(let n=0;n<NS;n++){if(S.cap){shipCapStep(h);continue}const p0=S.pos.clone(),a=th.clone();
+    for(const b of bodies){if(b.T.neb||b.T.warp||b.T.rep||b.m<.001||(BHR&&b.T.bh))continue;const dx=b.pos.x-S.pos.x,dy=b.pos.y-S.pos.y,dz=b.pos.z-S.pos.z,d2=dx*dx+dy*dy+dz*dz+.01,ff=G*b.m/(d2*Math.sqrt(d2));a.x+=dx*ff;a.y+=dy*ff;a.z+=dz*ff}
+    for(const q of HL){if(!q.gm)continue;const dx=q.p.x-S.pos.x,dy=q.p.y-S.pos.y,dz=q.p.z-S.pos.z,d2=dx*dx+dy*dy+dz*dz+.01,d1=Math.sqrt(d2),w=d1>=q.zr*3?0:d1<q.zr*1.5?1:(q.zr*3-d1)/(q.zr*1.5);if(!w)continue;const ff=w*q.gm/(d2*d1);a.x+=dx*ff;a.y+=dy*ff;a.z+=dz*ff}
+    const al=a.length();if(!isFinite(al))a.set(0,0,0);else if(al>(BHR?1e7:400))a.multiplyScalar((BHR?1e7:400)/al);
     S.vel.addScaledVector(a,h);
     if(brake)S.vel.lerp(ref,1-Math.exp(-h*5));else if(!any&&S.assist)S.vel.lerp(ref,1-Math.exp(-h*1.4));
     const sp=S.vel.length();if(sp>700)S.vel.multiplyScalar(700/sp);
-    S.pos.addScaledVector(S.vel,h);
+    S.pos.addScaledVector(S.vel,h);if(!S.cap)for(const q of HL){if(segHit(p0,S.pos,q.p,q.rs)){shipCapture(q);break}}
     for(const b of bodies){if(b.T.neb||b.T.warp||b.T.worm||b.chunk)continue;const dv=S.pos.clone().sub(b.pos),d=dv.length();
-      if(b.T.bh){if(d<b.r*1.15){shipDestroy('tragada por un agujero negro');return}continue}
+      if(b.T.bh){if(!BHR&&!S.cap&&d<b.r*1.15){shipDestroy('tragada por un agujero negro');return}continue}if(S.cap)continue;
       if(b.T.star){if(d<b.r*1.02){shipDestroy('incinerada por la estrella');return}const lum=(b.T.light||1)*Math.pow(b.m/1200,.35),Q=26*lum*Math.pow(b.r/Math.max(d,b.r),2);hot=Math.max(hot,Q-1);continue}
       if(b.T.vis)continue;
       const rr=b.r+.025;if(d<rr){const n2=dv.divideScalar(Math.max(d,1e-6)),rel=S.vel.clone().sub(b.vel),vn=rel.dot(n2);
@@ -1509,13 +1608,13 @@ function shipFrame(dt){const S=SH,k=S.keys;
   if(thrusting){const back=fw.clone().negate(),n=(GFX==='ultra'||GFX==='sultra')?4:2;for(let i=0;i<n;i++)emit(S.pos.clone().addScaledVector(back,.03),S.vel.clone().addScaledVector(back,4+Math.random()*5*(boost>1?3:1)).add(rv().multiplyScalar(.6)),i%2?'#ffb060':'#9fd8ff',.45+Math.random()*.4)}
   if(S.view==='first'){camera.position.copy(S.pos).addScaledVector(up,.007).addScaledVector(fw,.016);camera.quaternion.copy(S.q)}
   else{const tgt=S.pos.clone().addScaledVector(up,.025*S.zoom).addScaledVector(fw,-.13*S.zoom);if(S.snap)camera.position.copy(tgt);else camera.position.lerp(tgt,1-Math.exp(-dt*10));camera.up.copy(up);camera.lookAt(S.pos.clone().addScaledVector(fw,.1).addScaledVector(up,.005))}
-  S.snap=false;camera.position.add(rv().multiplyScalar(shake*.02));
+  S.snap=false;camera.position.add(rv().multiplyScalar(shake*.02));dreadFrame(S,dt,HL);
   // visión limitada: solo se ve lo cercano
   const lim=S.limit;for(const b of bodies){const v=!lim||S.pos.distanceTo(b.pos)<150+b.r*320;if(b.mesh.visible!==v)b.mesh.visible=v;if(b.trail)b.trail.visible=trailsOn&&v}
-  bgP.visible=bgL.visible=!lim;bgBH.forEach(g=>g.visible=!lim);
+  bgP.visible=bgL.visible=!lim;bgBH.forEach(g=>g.visible=!lim||S.nearG.has(g));
   // panel
   sg('scock').style.display=sg('scock2').style.display=sg('scross').style.display=S.view==='first'?'block':'none';if(S.rv!==S.view){S.rv=S.view;const st=sg('srw').style,f1=S.view==='first';st.left=f1?'50%':'10px';st.bottom=f1?'10px':'74px';st.width=st.height=f1?'168px':'110px';st.transform=f1?'translateX(-50%)':'none'}
-  if(++S.hud%4===0){const sp=S.vel.length(),rv2=S.vel.clone().sub(ref).length();sg('sinfo').innerHTML='Velocidad <b>'+rv2.toFixed(1)+'</b> u/s'+(boost>1?' · ⚡':'')+'<br>'+(nb?'Cerca: <b>'+(nb.T.name||nb.type)+'</b> · '+Math.max(0,nd).toFixed(1)+' u':'Espacio profundo')+'<br><span style="color:var(--dim)">Nave ≈ 0.05 u · Planeta ≈ 1.8 u</span>';
+  if(++S.hud%4===0){const sp=S.vel.length(),rv2=S.vel.clone().sub(ref).length();sg('sinfo').innerHTML='Velocidad <b>'+rv2.toFixed(1)+'</b> u/s'+(BHR?' · '+(Math.min(1,sp/C_LIGHT)*100|0)+'% c':'')+(boost>1?' · ⚡':'')+'<br>'+(nb?'Cerca: <b>'+(nb.T.name||nb.type)+'</b> · '+Math.max(0,nd).toFixed(1)+' u':'Espacio profundo')+'<br><span style="color:var(--dim)">Nave ≈ 0.05 u · Planeta ≈ 1.8 u</span>';
     sg('sheat').style.display=S.heat>.02?'block':'none';sg('sheatb').style.width=Math.min(100,S.heat*100)+'%'}}
 
 // ===== Nave: armas y radar =====
@@ -2263,7 +2362,9 @@ const tut=$('tut'),PCC=`<h3>🖥 Computadora</h3><ul><li><b>Arrastrar</b>: crea 
 {t:'✨ Qué puedes crear',h:`<p>En el modo Crear eliges una categoría y un cuerpo. Al elegirlo aparece una tarjeta que lo describe.</p><ul><li><b>Mundos</b>: planetas, lunas, asteroides, cometas.</li><li><b>Secuencia</b>: estrellas normales, desde pequeñas y rojas hasta enormes y azules. Cuanto más grande es una estrella, más brilla y menos dura.</li><li><b>Evolucionadas</b>: estrellas viejas, como las gigantes rojas.</li><li><b>Compactas</b>: restos de estrellas muertas (enana blanca, estrella de neutrones, púlsar…). Son pequeñísimas y muy densas.</li><li><b>Agujeros negros</b>: de distintos tamaños.</li><li><b>Exóticos</b>, <b>Estrellas teóricas</b> e <b>Hipotéticos</b>: cosas que la ciencia propone pero nadie ha observado (mira el paso 🌀).</li><li><b>Otros</b> y <b>Míos</b>: objetos especiales y los que tú diseñas con <b>✎ Diseñar</b>.</li></ul>`},
 {t:'⭐ La vida de una estrella',h:`<p>Las estrellas nacen en nubes de gas (nebulosas), brillan durante millones o miles de millones de años y luego cambian.</p><ul><li>Las <b>pequeñas</b> se apagan despacio y quedan como una enana blanca.</li><li>Las <b>grandes</b> se hinchan como gigantes rojas y pueden estallar en una <b>supernova</b>, dejando una estrella de neutrones o un agujero negro.</li></ul><p>Activa <b>Vida estelar</b> (en ⚙ Ajustes) para ver cómo envejecen solas. También puedes provocar una supernova con el arma del mismo nombre.</p>`},
 {t:'🕳 Agujeros negros',h:`<p>Un agujero negro es un objeto con tanta gravedad que <b>ni la luz puede escapar</b>. Por eso es negro.</p><ul><li>El <b>disco brillante</b> es materia que gira antes de caer dentro.</li><li>Algunos lanzan <b>chorros</b> de partículas a gran velocidad.</li><li>Su gravedad <b>curva la luz</b> que pasa cerca, deformando lo que hay detrás (efecto lente).</li></ul><p><b>Escala real</b> hace que su tamaño sea proporcional a su masa, como en la realidad. <b>BH lejanos</b> te lleva a los del fondo.</p>`},
-{t:'🌀 Cuerpos teóricos',h:`<p>"Teórico" significa que las ecuaciones lo permiten, pero <b>nadie lo ha observado</b>. Están en <b>Exóticos</b>, <b>Estrellas teóricas</b> e <b>Hipotéticos</b>.</p><ul><li><b>Agujero de gusano</b>: un atajo entre dos lugares. Pon una boca y luego otra (toca o arrastra dos veces): quedan unidas por una línea. Lo que entre por una sale por la otra, con su velocidad. Solo pasan cuerpos más pequeños que la boca. Para ir a la otra boca, edítala y toca <b>Ir a la otra boca</b>.</li><li><b>Agujero blanco</b>: lo contrario de un agujero negro. Nada entra; expulsa y repele todo.</li><li><b>Singularidad desnuda</b>: gravedad extrema sin horizonte que la oculte.</li><li><b>Burbuja de Alcubierre</b>: una burbuja de viaje más rápido que la luz. Arrastra para darle rumbo.</li><li><b>Halo de materia oscura</b>: masa invisible que solo se nota por cómo desvía a los demás.</li><li><b>Gravastar</b> y <b>estrella de bosones</b>: rivales teóricos de los agujeros negros y las estrellas.</li><li><b>Esfera, enjambre y mundo anillo</b>: megaestructuras que una civilización avanzada podría construir.</li></ul><p>Prueba los escenarios <b>Agujero de gusano</b> y <b>Cuerpos teóricos</b>.</p>`},
+{t:'🔬 Modo realismo',h:`<p>Se activa desde el menú de inicio (<b>🔬 Modo realismo</b>) o con el botón <b>🔬 Realismo</b> de los ajustes. Reúne en un solo botón todo lo que acerca el juego a la realidad:</p><ul><li><b>Gráficos:</b> pasa a Súper Ultra y añade un tono de imagen cinematográfico. Es el modo más pesado.</li><li><b>Escala y tiempo reales</b>, <b>visión sin dibujos</b>, vida estelar, gravedad lejana y <b>agujeros negros realistas</b>.</li><li><b>Límite de Roche:</b> si un cuerpo pequeño se acerca demasiado a un planeta, las mareas lo deshacen y sus pedazos forman un <b>anillo</b>, como creen los científicos que pasó con los anillos de Saturno.</li><li><b>Zona habitable:</b> un anillo verde tenue alrededor de cada estrella marca dónde un planeta podría tener agua líquida.</li><li><b>Atmósferas:</b> los planetas brillan en su borde, solo en el lado que ilumina su estrella.</li><li><b>Datos físicos:</b> al tocar un cuerpo ves su gravedad, su velocidad de escape, su órbita (con la 3ª ley de Kepler), su temperatura de equilibrio y su límite de Roche.</li></ul><p>Al desactivarlo, el juego vuelve a los ajustes que tenías antes.</p>`},
+ {t:'💀 Cómo te absorbería un agujero negro',h:`<p>Con <b>🕳 BH realistas</b> activado, la nave sigue la física real. Esto es lo que se vive, en orden:</p><ol><li><b>Velocidad de escape.</b> Cuanto más cerca, más rápido tendrías que ir para salir. En el <b>horizonte de sucesos</b> esa velocidad iguala la de la luz, y nada la supera: de ahí no se vuelve. Por eso la nave topa con un límite de 100 % c.</li><li><b>Dilatación del tiempo.</b> Cerca del agujero el tiempo corre más lento que lejos. Desde fuera, alguien te vería frenarte, enrojecer y quedarte casi congelado en el borde. Tú no notas nada raro; en el juego tu empuje y tu latido se vuelven lentos.</li><li><b>Luz desplazada al azul.</b> La luz del universo exterior cae hacia ti con energía extra, así que se ve más azul y brillante, y todo el cielo se comprime en un círculo cada vez más pequeño.</li><li><b>Espaguetización.</b> La gravedad es más fuerte en tus pies que en tu cabeza, y esa diferencia (la <b>fuerza de marea</b>) te estira como un hilo. En un agujero negro <b>estelar</b> pasa antes de cruzar el horizonte; en uno <b>supermasivo</b> las mareas son suaves y cruzarías el borde casi sin sentir nada.</li><li><b>Cruzar el horizonte.</b> A partir de ahí todos los caminos llevan hacia el centro, igual que el tiempo avanza siempre hacia adelante. No es una pared: simplemente ya no existe ruta de salida.</li><li><b>Singularidad.</b> En el centro la gravedad se vuelve extrema y las ecuaciones dejan de funcionar. Nadie sabe qué pasa de verdad ahí.</li></ol><p>La animación que ves al ser absorbido sigue ese orden: la imagen se estira, el cielo se vuelve un anillo azul que se encoge, la nave se alarga hacia el centro y todo se apaga en silencio.</p>`},
+ {t:'🌀 Cuerpos teóricos',h:`<p>"Teórico" significa que las ecuaciones lo permiten, pero <b>nadie lo ha observado</b>. Están en <b>Exóticos</b>, <b>Estrellas teóricas</b> e <b>Hipotéticos</b>.</p><ul><li><b>Agujero de gusano</b>: un atajo entre dos lugares. Pon una boca y luego otra (toca o arrastra dos veces): quedan unidas por una línea. Lo que entre por una sale por la otra, con su velocidad. Solo pasan cuerpos más pequeños que la boca. Para ir a la otra boca, edítala y toca <b>Ir a la otra boca</b>.</li><li><b>Agujero blanco</b>: lo contrario de un agujero negro. Nada entra; expulsa y repele todo.</li><li><b>Singularidad desnuda</b>: gravedad extrema sin horizonte que la oculte.</li><li><b>Burbuja de Alcubierre</b>: una burbuja de viaje más rápido que la luz. Arrastra para darle rumbo.</li><li><b>Halo de materia oscura</b>: masa invisible que solo se nota por cómo desvía a los demás.</li><li><b>Gravastar</b> y <b>estrella de bosones</b>: rivales teóricos de los agujeros negros y las estrellas.</li><li><b>Esfera, enjambre y mundo anillo</b>: megaestructuras que una civilización avanzada podría construir.</li></ul><p>Prueba los escenarios <b>Agujero de gusano</b> y <b>Cuerpos teóricos</b>.</p>`},
 {t:'🎮 Los 5 modos',h:`<ul><li><b>Crear</b>: elige un cuerpo, arrastra y suelta.</li><li><b>Editar</b>: toca un cuerpo para cambiar masa, tamaño y colores, fijarlo, frenarlo, enfocarlo o eliminarlo.</li><li><b>Destruir</b>: elige un arma (láser, misil, nuclear, supernova…) y toca un cuerpo. Los restos siguen orbitando. Un cuerpo pequeño que pasa muy cerca de uno enorme puede despedazarse por su gravedad.</li><li><b>Cámara</b>: gira la vista y acerca.</li><li><b>Mover</b>: desplázate por el espacio hacia otros sistemas.</li></ul>`},
 {t:'🕹 Controles',h:`<p>Los controles se adaptan a tu dispositivo:</p>${TOUCH?TCC+PCC:PCC+TCC}`},
 {t:'🎛 La barra de abajo',h:`<ul><li><b>Pausa</b> y <b>− +</b>: detienen o cambian la velocidad del tiempo.</li><li><b>Estelas</b>: dibujan el camino de cada cuerpo.</li><li><b>⚙ Ajustes</b>: Vida estelar, Nombres, Escala real, velocidad y distancia mínima del zoom, y efectos visuales (Lente, Cartoon, Luces). Si tu equipo va lento, apaga <b>Efectos</b>.</li><li><b>Escenarios</b> (Sistema solar, Binaria, Vía Láctea…): sistemas listos para explorar. <b>Limpiar</b> borra todo.</li></ul>`},
@@ -6267,6 +6368,109 @@ try{const t=document.getElementById('smtut');if(t){const mb=document.createEleme
 window.SUExp={intro:intOpen,hangar:hgOpen,get hangarState(){return HG}};
 }catch(e){console.warn('Expansión no se pudo iniciar',e)}})();
 
+</script>
+<!-- ===== Modo realismo: gráficos más fieles + física y datos reales de los cuerpos celestes ===== -->
+<script>
+(function(){'use strict';
+try{
+const $=id=>document.getElementById(id);
+const want=(id,on)=>{const b=$(id);if(b&&b.classList.contains('on')!==on)b.click()};
+const RL={on:false,prev:null},HZ=new Map();let rochN=0,rochToast=0;
+const gv=()=>typeof G!=='undefined'?G:1;
+const nm=b=>{try{return typeof nameOf==='function'?nameOf(b):(b.T.name||b.type)}catch(e){return b.T&&b.T.name||b.type}};
+// ---------- Panel de datos físicos ----------
+const pn=document.createElement('div');pn.id='rlp';
+pn.style.cssText='position:fixed;left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:4;display:none;max-width:250px;padding:8px 10px;border:1px solid #59b7ff66;border-radius:10px;background:rgba(8,12,22,.78);color:#cfe3ff;font-size:11.5px;line-height:1.5;pointer-events:none;backdrop-filter:blur(4px)';
+document.body.appendChild(pn);
+const fx=x=>!isFinite(x)?'∞':Math.abs(x)>=1e5||(x!==0&&Math.abs(x)<.01)?x.toExponential(2):(+x.toPrecision(3)).toString();
+function primaryOf(b){let p=null,best=0;for(const o of bodies){if(o===b||o.dead||o.T.neb||o.m<=b.m)continue;const f=o.m/(b.pos.distanceToSquared(o.pos)+1e-6);if(f>best){best=f;p=o}}return p}
+function hostStar(b){let h=null,best=0;for(const o of bodies){if(o===b||o.dead||!o.T.star||o.T.bh)continue;const f=(o.rlL||1)/(b.pos.distanceToSquared(o.pos)+1e-6);if(f>best){best=f;h=o}}return h}
+function panel(){
+  const b=(typeof sel!=='undefined')?sel:null;
+  if(!RL.on||!b||b.dead||(typeof shipOn!=='undefined'&&shipOn)||document.body.classList.contains('joy')){pn.style.display='none';return}
+  const g=gv(),L=[];L.push('<b>🔬 '+nm(b)+'</b>');
+  const gs=g*b.m/(b.r*b.r),ve=Math.sqrt(2*g*b.m/b.r),c=typeof C_LIGHT!=='undefined'?C_LIGHT:700;
+  if(b.T.bh&&typeof BHR!=='undefined'&&BHR)L.push('Velocidad de escape en el horizonte: <b>100 % de c</b>');
+  else{L.push('Gravedad superficial: <b>'+fx(gs)+'</b> u/s²');L.push('Velocidad de escape: <b>'+fx(ve)+'</b> u/s ('+fx(ve/c*100)+' % de c)')}
+  const pr=b.fixed?null:primaryOf(b);
+  if(pr){const r=b.pos.clone().sub(pr.pos),v=b.vel.clone().sub(pr.vel),d=r.length(),mu=g*(pr.m+b.m),e2=v.lengthSq()/2-mu/d;
+    if(e2<0){const a=-mu/(2*e2),h=r.clone().cross(v).length(),ec=Math.sqrt(Math.max(0,1+2*e2*h*h/(mu*mu))),T=2*Math.PI*Math.sqrt(a*a*a/mu);
+      L.push('Órbita ligada a <b>'+nm(pr)+'</b>: a = '+fx(a)+' u · e = '+ec.toFixed(2));L.push('Periodo (3ª ley de Kepler): <b>'+fx(T)+'</b> s')}
+    else L.push('Trayectoria <b>no ligada</b> a '+nm(pr)+' (energía positiva: no volverá)');
+    if(!pr.T.star&&!pr.T.bh&&b.deform){const rho=(pr.m/Math.pow(pr.r,3))/(b.m/Math.pow(b.r,3)),R=2.44*pr.r*Math.cbrt(Math.max(.2,rho));L.push('Límite de Roche de '+nm(pr)+': '+fx(R)+' u (estás a '+fx(d)+' u)')}}
+  if(!b.T.star&&!b.T.bh){const h=hostStar(b);if(h){const d=b.pos.distanceTo(h.pos),Lm=h.rlL||1,T=255*Math.pow(Lm,.25)/Math.sqrt(Math.max(.01,d/20));
+    L.push('Temperatura de equilibrio: <b>'+Math.round(T)+' K</b> ('+Math.round(T-273)+' °C) · '+(T<273?'helado':T<=373?'agua líquida posible':'demasiado caliente'))}}
+  pn.innerHTML=L.join('<br>');pn.style.display='block'}
+// ---------- Zona habitable visible ----------
+function hzSync(){const alive=new Set();
+  for(const b of bodies){if(b.dead||!b.T.star||b.T.bh||b.T.neb)continue;let Lm;try{Lm=starLum(b)}catch(e){continue}b.rlL=Lm;
+    if(!(Lm>=.02)||b.T.cat==='compactas')continue;const a=20*Math.sqrt(Lm/1.7),c=20*Math.sqrt(Lm/.32);if(c>3000||c<b.r*1.5)continue;alive.add(b);
+    let e=HZ.get(b);if(!e||Math.abs(Lm-e.L)/e.L>.06){if(e){scene.remove(e.m);e.m.geometry.dispose()}
+      const m=new THREE.Mesh(new THREE.RingGeometry(Math.max(a,b.r*1.2),c,128),e?e.m.material:new THREE.MeshBasicMaterial({color:0x4dff9a,transparent:true,opacity:.09,side:THREE.DoubleSide,depthWrite:false}));
+      m.rotation.x=-Math.PI/2;m.raycast=()=>{};scene.add(m);e={m,L:Lm};HZ.set(b,e)}
+    e.m.position.copy(b.pos)}
+  for(const [b,e] of HZ)if(!alive.has(b)){scene.remove(e.m);e.m.geometry.dispose();e.m.material.dispose();HZ.delete(b)}}
+// ---------- Atmósferas (brillo de Rayleigh solo en el lado iluminado) ----------
+const VS='varying vec3 n;varying vec3 v;void main(){n=normalize(normalMatrix*normal);vec4 mv=modelViewMatrix*vec4(position,1.);v=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}';
+const FS='uniform vec3 col;uniform vec3 L;uniform float k;uniform float p;varying vec3 n;varying vec3 v;void main(){vec3 nn=normalize(n);float f=pow(1.-max(dot(nn,normalize(v)),0.),p);float lit=.12+.88*smoothstep(-.25,.55,dot(nn,L));float a=f*lit*k;gl_FragColor=vec4(col*1.8,a);}';
+function addAtm(b){const gas=b.style==='bandas'||b.type==='gigante',p=Array.isArray(b.pal)&&Array.isArray(b.pal[0])?b.pal[0]:[.5,.6,.9];
+  const col=gas?new THREE.Color(Math.min(1,p[0]*1.3+.1),Math.min(1,p[1]*1.3+.1),Math.min(1,p[2]*1.3+.1)):new THREE.Color(.32,.58,1).lerp(new THREE.Color(p[0],p[1],p[2]),.18);
+  const mat=new THREE.ShaderMaterial({uniforms:{col:{value:col},L:{value:new THREE.Vector3(0,0,1)},k:{value:gas?.9:Math.max(.25,Math.min(1,b.m/1.2))},p:{value:gas?2.4:3.2}},vertexShader:VS,fragmentShader:FS,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false});
+  const m=new THREE.Mesh(new THREE.SphereGeometry(1,40,28),mat);m.scale.setScalar(gas?1.1:1.07);m.raycast=()=>{};b.mesh.add(m);b.rlAtm=m}
+function atmSync(){for(const b of bodies){if(b.dead||b.rlAtm||!b.deform||b.chunk||!b.mesh||b.m<.3||b.m>300)continue;addAtm(b)}}
+function atmClear(){for(const b of bodies){if(b.rlAtm){try{b.mesh.remove(b.rlAtm);b.rlAtm.geometry.dispose();b.rlAtm.material.dispose()}catch(e){}b.rlAtm=null}}}
+const _d=new THREE.Vector3();
+function atmLight(){for(const b of bodies){if(!b.rlAtm||b.dead)continue;const h=hostStar(b);if(h){_d.copy(h.pos).sub(b.pos).normalize().transformDirection(camera.matrixWorldInverse);b.rlAtm.material.uniforms.L.value.copy(_d)}}}
+// ---------- Límite de Roche: una luna demasiado cerca se deshace y forma un anillo ----------
+function rocheBreak(sm,big){const rel=sm.pos.clone().sub(big.pos),d=rel.length(),n=rel.clone().normalize(),vr=sm.vel.clone().sub(big.vel);
+  let ax=rel.clone().cross(vr);if(ax.lengthSq()<1e-8)ax.set(0,1,0);ax.normalize();const tg=ax.clone().cross(n).normalize(),vc=Math.sqrt(gv()*big.m/d),N=Math.min(18,Math.max(8,Math.round(8+sm.r*6)));
+  for(let i=0;i<N;i++){const a=Math.random()*Math.PI*2,dd=d*(1+(Math.random()-.5)*.06),c=Math.cos(a),s=Math.sin(a),
+      pos=n.clone().multiplyScalar(c).addScaledVector(tg,s).multiplyScalar(dd).add(big.pos).addScaledVector(ax,(Math.random()-.5)*sm.r*.3),
+      dv=n.clone().multiplyScalar(-s).addScaledVector(tg,c).multiplyScalar(vc*(1+(Math.random()-.5)*.03)).add(big.vel),
+      k=sm.bc?(Math.random()*sm.N)|0:0,col=sm.bc?[sm.bc[k*3],sm.bc[k*3+1],sm.bc[k*3+2]]:(sm.T.color||[.6,.6,.6]);
+    addBody('asteroide',pos.x,pos.y,pos.z,dv.x,dv.y,dv.z,{chunk:true,col,r:sm.r*(.1+Math.random()*.14),m:sm.m*.9/N})}
+  removeBody(sm);const t=performance.now();if(t-rochToast>4000){rochToast=t;toast('Límite de Roche: la gravedad de '+nm(big)+' deshizo el cuerpo y formó un anillo')}}
+function rocheTick(){if(bodies.length<2||bodies.length>320)return;
+  for(const sm of bodies){if(sm.dead||sm.chunk||sm.fixed||!sm.deform||sm.T.star)continue;
+    for(const big of bodies){if(big===sm||big.dead||big.T.star||big.T.bh||big.T.neb||big.T.vis||big.m<sm.m*10)continue;
+      const d=sm.pos.distanceTo(big.pos),rho=(big.m/Math.pow(big.r,3))/(sm.m/Math.pow(sm.r,3)),R=2.44*big.r*Math.cbrt(Math.max(.2,rho));
+      if(d<R&&d>big.r+sm.r){rocheBreak(sm,big);return}}}}
+if(typeof physics==='function'){const _p=physics;physics=function(dt){_p(dt);if(RL.on&&(++rochN&7)===0)try{rocheTick()}catch(e){}}}
+// ---------- Gráficos: tono cinematográfico ----------
+function tone(on){renderer.toneMapping=on?THREE.ACESFilmicToneMapping:THREE.NoToneMapping;renderer.toneMappingExposure=on?1.2:1;
+  scene.traverse(o=>{const ms=o.material?(Array.isArray(o.material)?o.material:[o.material]):[];ms.forEach(m=>{m.needsUpdate=true})})}
+// ---------- Activar / desactivar ----------
+function paint(){const a=$('smrl'),b=$('rlb');if(a)a.querySelector('span').textContent=RL.on?' ✓ activo':'';if(b)b.classList.toggle('on',RL.on)}
+function setRealism(on){if(on===RL.on)return;
+  if(on){const ids=['real','rvb','age','bgg','gridb','fxt'],pv={ts:typeof TSC!=='undefined'&&TSC<1?'real':'normal',gfx:typeof GFX!=='undefined'?GFX:null,bhr:typeof BHR!=='undefined'&&BHR};
+    ids.forEach(i=>{const e=$(i);pv[i]=e?e.classList.contains('on'):false});RL.prev=pv;RL.on=true;
+    ['real','rvb','age','bgg'].forEach(i=>want(i,true));['gridb','fxt'].forEach(i=>want(i,false));
+    try{setTS('real',true)}catch(e){}try{if(!BHR)setBHR(true)}catch(e){}
+    try{if(typeof GFX!=='undefined'&&!UM(GFX)){if(typeof LOWQ!=='undefined'&&LOWQ)toast('Equipo en gama baja: elige Súper Ultra más tarde si tu equipo aguanta');else if(confirm('El modo realismo usa los gráficos Súper Ultra, que son MUY pesados y pueden congelar equipos modestos. ¿Activarlos?'))setGfx('sultra',true)}}catch(e){}
+    try{tone(true)}catch(e){}
+    toast('🔬 Modo realismo: escala y tiempo reales, visión sin dibujos, BH realistas, anillos por límite de Roche, zona habitable, atmósferas y datos físicos. Toca un cuerpo para ver sus datos.')
+  }else{const pv=RL.prev||{};RL.on=false;
+    ['real','rvb','age','bgg','gridb','fxt'].forEach(i=>{if(i in pv)want(i,pv[i])});
+    try{setTS(pv.ts||'normal',true)}catch(e){}try{if(!pv.bhr&&BHR)setBHR(false)}catch(e){}
+    try{if(pv.gfx&&GFX!==pv.gfx)setGfx(pv.gfx,true)}catch(e){}
+    try{tone(false)}catch(e){}
+    for(const [b,e] of HZ){scene.remove(e.m);e.m.geometry.dispose();e.m.material.dispose()}HZ.clear();atmClear();pn.style.display='none';toast('Modo realismo desactivado')}
+  paint()}
+window.suSetRealism=setRealism;
+// botones: menú de inicio y ajustes
+const mb=document.createElement('button');mb.id='smrl';mb.title='Gráficos Súper Ultra mejorados, escala y tiempo reales y física fiel: límite de Roche, zona habitable, atmósferas y datos de cada cuerpo';mb.style.borderColor='#59b7ff';mb.innerHTML='<b>🔬 Modo realismo</b><span></span>';
+mb.onclick=()=>{setRealism(true);const p=$('smplay');if(p)p.click()};
+const pl=$('smplay');if(pl)pl.insertAdjacentElement('afterend',mb);
+const rb=document.createElement('button');rb.id='rlb';rb.title='Modo realismo: física y gráficos fieles a la realidad';rb.textContent='🔬 Realismo';rb.onclick=()=>setRealism(!RL.on);
+const anchor=$('bhr');if(anchor)anchor.insertAdjacentElement('beforebegin',rb);else{const ad=$('adv');if(ad)ad.appendChild(rb)}
+// bucle propio (solo trabaja con el modo activo)
+let t1=0,tp=0;(function tick(t){requestAnimationFrame(tick);if(!RL.on)return;
+  for(const [b,e] of HZ)e.m.position.copy(b.pos);
+  if(t-t1>1000){t1=t;try{hzSync();atmSync()}catch(e){}}
+  try{atmLight()}catch(e){}
+  if(t-tp>250){tp=t;try{panel()}catch(e){}}})(0);
+}catch(e){console.error('Modo realismo:',e)}
+})();
 </script>
 </body>
 </html>
